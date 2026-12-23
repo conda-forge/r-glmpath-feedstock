@@ -3,7 +3,7 @@
 
 package:
   name: r-glmpath
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c83e1277cb05fc47fe087d21eea4875bf1473f28dd7bd8024971241d1ac671c9
 
 build:
-  number: 4
+  number: 5
   rpaths:
     - lib/R/lib/
     - lib/
